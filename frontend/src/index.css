@@ -2,5 +2,5 @@
 @tailwind components;
 @tailwind utilities;
 
-body { @apply bg-slate-50 text-slate-900 dark:bg-slate-900 dark:text-slate-100; }
+body { @apply bg-[#f8fcff] text-slate-900 dark:bg-slate-900 dark:text-slate-100; }
 @media print { aside, header, .no-print { display: none !important; } }
